@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CGPA Calculator</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+
+    <div class="student-info">
+        <input
+            type="text"
+            id="studentName"
+            placeholder="Enter Student Name">
+        <input
+            type="number"
+            id="semesterNumber"
+            placeholder="Enter Semester Number"
+            min="1"
+            max="12">
+    </div>
+
+    <div class="semester-header">
+        <h3 id="semesterHeading">Semester</h3>
+        <div class="mini-cgpa">
+            CGPA : <span id="miniCgpa">0.00</span>
+        </div>
+    </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>Credits</th>
+                    <th>Grade</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="subjectTable">
+
+                <tr>
+                    <td><input type="text" value="Thermodynamics"></td>
+
+                    <td>
+                        <input type="number" class="credit" value="4">
+                    </td>
+
+                    <td>
+                        <select class="grade">
+                            <option>O</option>
+                            <option selected>A+</option>
+                            <option>A</option>
+                            <option>B+</option>
+                            <option>B</option>
+                        </select>
+                    </td>
+
+                    <td>
+                        <button class="deleteBtn">🗑</button>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+
+        <button id="addSubject">
+            + Add Subject
+        </button>
+        <button id="exportPdf">
+            📄 Export PDF
+        </button>
+        <div class="stats">
+
+            <div class="card">
+                <h4>Total Credits</h4>
+                <span id="credits">0</span>
+            </div>
+
+            <div class="card">
+                <h4>Earned Points</h4>
+                <span id="points">0</span>
+            </div>
+
+            <div class="card">
+                <h4>CGPA</h4>
+                <span id="cgpaSmall">0</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+
+    <div class="right-panel">
+
+        <h2>OVERALL CGPA</h2>
+
+        <div class="digital-display">
+            <span id="cgpaDisplay">0.00</span>
+        </div>
+
+        <p>OUT OF 10.00</p>
+
+        <div class="message">
+            CONSISTENCY TODAY, EXCELLENCE TOMORROW
+        </div>
+
+        <div class="bottom-stats">
+
+            <div class="stat-box">
+                <h4>Total Credits</h4>
+                <span id="credit2">0</span>
+            </div>
+
+            <div class="stat-box">
+                <h4>Credits Earned</h4>
+                <span id="earned2">0</span>
+            </div>
+
+            <div class="stat-box">
+                <h4>Percentage</h4>
+                <span id="percent">0%</span>
+            </div>
+
+            <div class="stat-box">
+                <h4>Rank</h4>
+                <span>TOP 10%</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
